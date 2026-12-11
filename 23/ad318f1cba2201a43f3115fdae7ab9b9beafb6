@@ -1,0 +1,30 @@
+.box.toml
+  h_e90f0321dd544b 1
+.gitignore
+  h_e90f0321dd544b 1-4
+App/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_e90f0321dd544b 1
+App/Assets.xcassets/Contents.json
+  h_e90f0321dd544b 1
+App/PrivacyInfo.xcprivacy
+  h_e90f0321dd544b 1-14
+App/StarterApp.swift
+  h_e90f0321dd544b 3-17,19-22,24
+AppTests/StarterTests.swift
+  h_e90f0321dd544b 1-11
+README.md
+  h_e90f0321dd544b 3-15
+project.yml
+  h_e90f0321dd544b 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "23ad318f1cba2201a43f3115fdae7ab9b9beafb6",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
