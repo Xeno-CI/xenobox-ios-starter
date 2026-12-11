@@ -1,0 +1,25 @@
+name: box
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md']
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: box-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    if: vars.BOX_CONNECTED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Xeno-CI/box-build@v1
+        with:
+          account: ${{ github.repository_owner }}
+          command: test
